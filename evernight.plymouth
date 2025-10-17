@@ -1,0 +1,9 @@
+[Plymouth Theme]
+Name=evernight
+Description=display evernight dance
+Comment=created By pedil (@aaidilz)
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/evernight
+ScriptFile=/usr/share/plymouth/themes/evernight/evernight.script
